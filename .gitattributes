@@ -1,0 +1,2 @@
+# Keep the original UCI download byte-identical for model checksum validation.
+data/data.csv -text whitespace=cr-at-eol
